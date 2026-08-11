@@ -19,3 +19,7 @@ A **confeitaria sempre doce** deseja expandir sua atuação criando um site para
 - Telefone
 - Endereço
 - Texto da mensagem 
+
+## modelagem conceitual 
+![](image.png) 
+
